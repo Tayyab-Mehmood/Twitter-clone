@@ -1,0 +1,103 @@
+
+ 
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container-fluid {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-item {
+    padding: 12px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.sidebar-item:hover {
+    background-color: #e8f5fd;
+}
+
+.tweet-input {
+    border: none;
+    resize: none;
+}
+
+.tweet-input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.tweet-actions i {
+    color: #536471;
+}
+
+.tweet-actions i:hover {
+    color: #1da1f2;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+ 
+ @media (max-width: 1200px) {
+    .col-3.position-fixed {
+        position: static !important;
+        width: 100%;
+        border-bottom: 1px solid #e1e8ed;
+    }
+
+    .col-6.offset-3 {
+        width: 100%;
+        margin: 0;
+    }
+
+    .col-3.offset-9 {
+        display: block;
+        width: 100%;
+        border-top: 1px solid #e1e8ed;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar-item span {
+        display: none;
+    }
+
+    .tweet-actions {
+        font-size: 14px;
+    }
+
+    .tweet p {
+        font-size: 15px;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+
+    .col-3.offset-9 {
+        display: block;
+        position: static;
+        width: 100%;
+        border-top: 1px solid #e1e8ed;
+    }
+}
+
+@media (min-width: 1200px) {
+    .col-3.offset-9 {
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+    }
+} 

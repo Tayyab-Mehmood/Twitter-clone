@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Profile Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #f5f8fa;
+        }
+        .profile-header {
+            position: relative;
+            background-color: #1da1f2;
+            height: 200px;
+        }
+        .profile-picture {
+            width: 150px;
+            height: 150px;
+            border: 5px solid #1da1f2;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -60px;
+            left: 20px;
+        }
+        .profile-info {
+            margin-top: 80px;
+            padding: 20px;
+        }
+        .profile-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .profile-username {
+            color: #657786;
+        }
+        .tweet {
+            width: 100vw;
+            background: #ffffff;
+            
+            
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+        .tweet:hover {
+            background-color: #f0f8ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Profile Header -->
+        <div class="profile-header">
+            <div class="profile-picture">
+                <img src="images/images4.jpg" alt="Profile Picture" height="150" width="150" class="rounded-circle me-2" >
+            </div>
+        </div>
+
+        <!-- Profile Info -->
+        <div class="profile-info">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="profile-name">Tayyab Mehmood</div>
+                    <div class="profile-username">@tayyabmehmood</div>
+                </div>
+                <button class="btn btn-outline-primary">Follow</button>
+            </div>
+            <p class="mt-3">Web developer, tech enthusiast, and passionate | Sharing thoughts about technology and life.</p>
+            <div class="d-flex text-secondary">
+                <span class="me-3"><strong>500</strong> Tweets</span>
+                <span class="me-3"><strong>1.2K</strong> Following</span>
+                <span><strong>10.5K</strong> Followers</span>
+            </div>
+        </div>
+
+        <!-- Tweets Section -->
+        <div class="mt-4">
+            <div class="d-flex">
+
+                
+                <img src="/images/images4.jpg" height="48" width="48" class="rounded-circle me-2" alt="Profile">
+                <div class="tweet">
+                <div>
+                    <div class="d-flex align-items-center mb-1">
+                        <span class="fw-bold me-2">Tayyab</span>
+                        <span class="text-muted">@tayyabmehmood 5h</span>
+                    </div>
+                    <p class="mb-2">" Hello this is My first tweet </p>
+                    <figure>
+                      <img class="w-100" src="">
+                  </figure>
+                    <div class="tweet-actions d-flex justify-content-between w-75">
+                        <div><i class="far fa-comment"></i> <span class="ms-1">18</span></div>
+                        <div><i class="fas fa-retweet"></i> <span class="ms-1">89</span></div>
+                        <div><i class="far fa-heart"></i> <span class="ms-1">563</span></div>
+                        <div><i class="far fa-share-square"></i></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            
+        </div>
+        <div class="mt-4">
+            <div class="d-flex">
+                <img src="/images/images4.jpg" height="48" width="48" class="rounded-circle me-2" alt="Profile">
+                <div class="tweet">
+                <div>
+                    <div class="d-flex align-items-center mb-1">
+                        <span class="fw-bold me-2">Tayyab</span>
+                        <span class="text-muted">@tayyabmehmood 5h</span>
+                    </div>
+                    <p class="mb-2">Success is the sum of small efforts repeated day in and day out. Keep pushing forward, because hard work always beats talent when talent doesn't work hard." </p>
+                    <figure>
+                      <img class="w-100" src="">
+                  </figure>
+                    <div class="tweet-actions d-flex justify-content-between w-75">
+                        <div><i class="far fa-comment"></i> <span class="ms-1">18</span></div>
+                        <div><i class="fas fa-retweet"></i> <span class="ms-1">89</span></div>
+                        <div><i class="far fa-heart"></i> <span class="ms-1">563</span></div>
+                        <div><i class="far fa-share-square"></i></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="mt-4">
+            <div class="d-flex">
+                <img src="/images/images4.jpg" height="48" width="48" class="rounded-circle me-2" alt="Profile">
+                <div class="tweet">
+                <div>
+                    <div class="d-flex align-items-center mb-1">
+                        <span class="fw-bold me-2">Tayyab</span>
+                        <span class="text-muted">@tayyabmehmood 5h</span>
+                    </div>
+                    <p class="mb-2">"Happiness is not something ready-made; it comes from your own actions. Let your joy shine—it becomes contagious when shared with others!" </p>
+                    <figure>
+                      <img class="w-100" src="">
+                  </figure>
+                    <div class="tweet-actions d-flex justify-content-between w-75">
+                        <div><i class="far fa-comment"></i> <span class="ms-1">18</span></div>
+                        <div><i class="fas fa-retweet"></i> <span class="ms-1">89</span></div>
+                        <div><i class="far fa-heart"></i> <span class="ms-1">563</span></div>
+                        <div><i class="far fa-share-square"></i></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
